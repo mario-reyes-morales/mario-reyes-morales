@@ -15,6 +15,9 @@ Estudio 4º del Grado en Ingeniería de Computadores en la Universidad Politécn
 
 ### Proyectos Destacados
 
+* **[S-PockShower](https://github.com/r-nunop/esp-shower)**
+  Ducha portátil IoT desarrollada en grupo con un ESP32 en C (ESP-IDF y FreeRTOS). Máquina de estados con cortes de seguridad, sensores de temperatura, nivel y turbidez, control de bomba, válvula y calentador por relés, pantalla táctil con LVGL, telemetría y control remoto por MQTT con ThingsBoard, alertas por Telegram y actualización OTA.
+
 * **[FPGA-Sistema-Accesibilidad](https://github.com/mario-reyes-morales/FPGA-Sistema-Accesibilidad)**
   Sistema de alarma doméstica accesible desarrollado en VHDL para la placa FPGA Digilent Basys3. Implementa divisores de reloj multifrecuencia, salida VGA, tonos de zumbador y LEDs RGB.
 
